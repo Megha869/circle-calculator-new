@@ -20,7 +20,7 @@ rl.question("Enter radius: ", function(radius) {
         console.log("Please enter a valid positive radius.");
     } else {
         console.log("Area of Circle:", calculateCircleArea(radius));
-        console.log("Circle Circumference:", calculateCircumference(radius));
+        console.log("Circumference of Circle:", calculateCircumference(radius));          
     }
 
     rl.close();
