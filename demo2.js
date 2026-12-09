@@ -1,4 +1,3 @@
-
 const readline = require("readline");
 
 const rl = readline.createInterface({
@@ -20,12 +19,10 @@ rl.question("Enter radius: ", function(radius) {
     if (isNaN(radius) || radius < 0) {
         console.log("Please enter a valid positive radius.");
     } else {
-        console.log("Circle Area:", calculateCircleArea(radius));
+        console.log("Area of Circle:", calculateCircleArea(radius));
         console.log("Circle Circumference:", calculateCircumference(radius));
     }
 
     rl.close();
 });
-
-
 
